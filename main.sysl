@@ -34,7 +34,7 @@ w.html(page()).unwrap()
 // Blocks until the window closes.
 w.run().unwrap()
 
-print(f"the window closed after ${*clicks}%d clicks")
+println(f"the window closed after ${*clicks}%d clicks")
 
 private page() -> string = raw"""
     <!doctype html>
